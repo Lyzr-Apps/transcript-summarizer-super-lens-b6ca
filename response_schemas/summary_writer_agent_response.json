@@ -1,0 +1,62 @@
+{
+  "agent_name": "Summary Writer Agent",
+  "agent_id": "69a09577488a186a311cc2d0",
+  "description": "Takes a raw meeting transcript and generates a structured, professional summary in the tone of a SaaS sales director. Output includes meeting overview, key highlights (decisions made, customer pain points/objections, deal status, competitive mentions, follow-up questions), and action items with owners and deadlines. On revision cycles, incorporates verification feedback to correct omissions or errors.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "meeting_overview": "string",
+    "key_highlights": {
+      "decisions_made": [
+        "string"
+      ],
+      "pain_points_objections": [
+        "string"
+      ],
+      "deal_status": [
+        "string"
+      ],
+      "competitive_mentions": [
+        "string"
+      ],
+      "follow_up_questions": [
+        "string"
+      ]
+    },
+    "action_items": [
+      {
+        "task": "string",
+        "owner": "string",
+        "deadline": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "meeting_overview": "A concise overview of the meeting including participants, purpose, and context",
+    "key_highlights": {
+      "decisions_made": [
+        "sample string"
+      ],
+      "pain_points_objections": [
+        "sample string"
+      ],
+      "deal_status": [
+        "sample string"
+      ],
+      "competitive_mentions": [
+        "sample string"
+      ],
+      "follow_up_questions": [
+        "sample string"
+      ]
+    },
+    "action_items": [
+      {
+        "task": "Description of the action item",
+        "owner": "Person responsible for the task",
+        "deadline": "Due date or timeframe for the task"
+      }
+    ]
+  }
+}

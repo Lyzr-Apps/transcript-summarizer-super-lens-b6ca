@@ -1,0 +1,19 @@
+{
+  "agent_name": "Verification Agent",
+  "agent_id": "69a0958aac231956dceb6a44",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "is_verified": "boolean",
+    "confidence_score": "number",
+    "verification_message": "string",
+    "flagged_issues": [
+      {
+        "category": "string",
+        "description": "string",
+        "suggestion": "string"
+      }
+    ]
+  }
+}

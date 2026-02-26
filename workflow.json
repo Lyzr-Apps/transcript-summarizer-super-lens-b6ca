@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Meeting Transcript",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "summary_writer_agent",
+      "type": "Agent",
+      "label": "Summary Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a09577488a186a311cc2d0"
+    },
+    {
+      "id": "verification_agent",
+      "type": "Agent",
+      "label": "Verification Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a0958aac231956dceb6a44"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Verified Summary",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "summary_writer_agent"
+    },
+    {
+      "source": "summary_writer_agent",
+      "target": "verification_agent"
+    },
+    {
+      "source": "verification_agent",
+      "target": "output_node"
+    }
+  ]
+}

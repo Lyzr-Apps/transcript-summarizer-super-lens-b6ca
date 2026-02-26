@@ -1,0 +1,24 @@
+{
+  "agent_name": "Summary Writer Agent",
+  "agent_id": "69a09577488a186a311cc2d0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "meeting_overview": "string",
+    "key_highlights": {
+      "decisions_made": ["string"],
+      "pain_points_objections": ["string"],
+      "deal_status": ["string"],
+      "competitive_mentions": ["string"],
+      "follow_up_questions": ["string"]
+    },
+    "action_items": [
+      {
+        "task": "string",
+        "owner": "string",
+        "deadline": "string"
+      }
+    ]
+  }
+}

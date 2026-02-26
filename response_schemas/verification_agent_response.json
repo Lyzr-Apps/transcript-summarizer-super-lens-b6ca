@@ -1,0 +1,32 @@
+{
+  "agent_name": "Verification Agent",
+  "agent_id": "69a0958aac231956dceb6a44",
+  "description": "Cross-references the generated summary against the original transcript to verify completeness and accuracy. Checks that all key decisions, pain points, competitive mentions, deal updates, open items, and action items are correctly captured. Outputs either a verification pass confirmation or a structured list of omissions, inaccuracies, and suggested corrections.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "is_verified": "boolean",
+    "confidence_score": "number",
+    "verification_message": "string",
+    "flagged_issues": [
+      {
+        "category": "string",
+        "description": "string",
+        "suggestion": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "is_verified": false,
+    "confidence_score": 0,
+    "verification_message": "Overall verification assessment message",
+    "flagged_issues": [
+      {
+        "category": "Type of issue: omission, inaccuracy, or incomplete",
+        "description": "Detailed description of the issue",
+        "suggestion": "Suggested correction or addition"
+      }
+    ]
+  }
+}
